@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allsvenskan 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Allsvenskan<span>2026</span></a>
+      <nav class="main-nav" aria-label="Huvudnavigering">
+        <a href="#tabell">Tabell</a>
+        <a href="#matcher">Matcher</a>
+        <a href="#kommande">Kommande</a>
+        <a href="#statistik">Statistik</a>
+        <a href="#skytteliga">Skytteliga</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Öppna meny">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Allsvenskan 2026</h1>
+        <p class="hero-subtitle">Matcher, resultat, tabeller och statistik samlat på ett ställe.</p>
+        <div class="meta-pills" id="meta-pills">
+          <span class="pill">Säsong 2026</span>
+          <span class="pill" id="round-pill">Omgång –</span>
+          <span class="pill" id="updated-pill">Uppdaterad –</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="tabell" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Tabell</h2>
+          <div class="table-tabs">
+            <button class="tab-btn active" data-table="total">Total</button>
+            <button class="tab-btn" data-table="home">Hemma</button>
+            <button class="tab-btn" data-table="away">Borta</button>
+            <button class="tab-btn" data-table="form">Form</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="table-responsive">
+            <table id="standings-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Lag</th>
+                  <th>M</th>
+                  <th>V</th>
+                  <th>O</th>
+                  <th>F</th>
+                  <th>GM</th>
+                  <th>IM</th>
+                  <th>MS</th>
+                  <th>P</th>
+                  <th>Form</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="matcher" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Resultat</h2>
+          <select id="round-filter" aria-label="Filtrera omgång">
+            <option value="all">Alla omgångar</option>
+          </select>
+        </div>
+        <div id="results-list" class="match-list"></div>
+      </div>
+    </section>
+
+    <section id="kommande" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Kommande matcher</h2>
+        </div>
+        <div id="upcoming-list" class="match-list"></div>
+      </div>
+    </section>
+
+    <section id="statistik" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Lagstatistik</h2>
+        </div>
+        <div class="stats-grid" id="team-stats"></div>
+      </div>
+    </section>
+
+    <section id="publik" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Publik</h2>
+        </div>
+        <div class="stats-grid" id="attendance-stats"></div>
+      </div>
+    </section>
+
+    <section id="skytteliga" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Skytteliga</h2>
+        </div>
+        <div class="card">
+          <div class="table-responsive">
+            <table id="scorers-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Spelare</th>
+                  <th>Lag</th>
+                  <th>Mål</th>
+                  <th>Straffar</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Byggd för GitHub Pages. Datakälla konfigureras i <code>js/config.js</code>.</p>
+      <p id="data-source">Datakälla: exempeldata</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

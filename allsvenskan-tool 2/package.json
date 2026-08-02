@@ -1,0 +1,10 @@
+{
+  "name": "allsvenskan-tool",
+  "version": "1.0.0",
+  "description": "Allsvenskan-statistik med automatisk datahämtning",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-data.js"
+  },
+  "license": "MIT"
+}
